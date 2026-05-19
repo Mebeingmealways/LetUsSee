@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" data-nation="water">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=5" />
+
+    <!-- Primary SEO -->
+    <title>Let Us See — Swipe a film. Find your person.</title>
+    <meta name="description" content="Swipe through world cinema and anime, match with humans who want to watch the same film with you. Solo, couple, local, and nearby modes. No ratings. No borders." />
+    <meta name="keywords" content="movies, films, anime, swipe, match, world cinema, watch together, couple, local, nearby, PWA" />
+    <meta name="author" content="LetusSEE" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#0277BD" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#0277BD" />
+    <meta name="color-scheme" content="dark" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Let Us See — Swipe a film. Find your person." />
+    <meta property="og:description" content="Match with humans who want to watch the same film with you. World cinema, no ratings, no borders." />
+    <meta property="og:site_name" content="Let Us See" />
+    <meta property="og:image" content="/icons/og-1200x630.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Let Us See — Swipe a film. Find your person." />
+    <meta name="twitter:description" content="Swipe films. Match with someone who wants to watch the same one with you." />
+    <meta name="twitter:image" content="/icons/og-1200x630.png" />
+
+    <!-- PWA / iOS -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Let Us See" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Performance -->
+    <link rel="preconnect" href="https://image.tmdb.org" crossorigin />
+    <link rel="preconnect" href="https://api.themoviedb.org" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://api.jikan.moe" />
+    <link rel="dns-prefetch" href="https://0.peerjs.com" />
+
+    <!-- Fonts -->
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Dancing+Script:wght@700&family=Inter:wght@400;500;600;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Dancing+Script:wght@700&family=Inter:wght@400;500;600;700&display=swap"
+    />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Let Us See",
+        "url": "https://letussee.pages.dev",
+        "description": "Tinder for movies: swipe through world cinema and anime to match with humans who want to watch the same film with you.",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript and a modern browser.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+
+    <!-- Anti-FOUC: paint backdrop color before the bundle loads -->
+    <style>
+      html, body { background: #050816; color: white; }
+      body { font-family: Inter, system-ui, -apple-system, sans-serif; }
+      .__boot {
+        position: fixed; inset: 0; display: grid; place-items: center;
+        color: rgba(255,255,255,0.5); font-family: "Cinzel", serif; letter-spacing: 0.3em;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="__boot">Let Us See</div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

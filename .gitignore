@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+.vite
+.DS_Store
+*.log
+.wrangler/
+.agents/
+tsconfig.tsbuildinfo
+excalidraw.log
